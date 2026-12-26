@@ -1,3 +1,5 @@
+I adjusted it so the snow doesn't start from the top, but instead covers the entire screen right away.
+
 # snow
 Make it snow on your web site.
 
