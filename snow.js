@@ -108,7 +108,7 @@ window.snow = (function(){
 	}
 
 	function Flake(fall){
-		this.y = rnd(-H, 0);
+		this.y = rnd(0, H);
 		this.x = fall.rndX();
 		this.radius = rnd(1, fall.maxRadius);
 		if (fall.maxRadius>1) {
